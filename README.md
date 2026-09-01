@@ -2,6 +2,10 @@
 
 A complete, end-to-end mechatronics project featuring custom PCB design and bare-metal embedded firmware. This system automates the precise feeding and cutting of wire using a Texas Instruments TM4C123G microcontroller, stepper motors, and servo actuators.
 
+## 🎥 Video Demonstration
+You can watch a detailed video walkthrough explaining the component integration, system architecture, and bare-metal C logic here: 
+[**Watch Hardware Architecture Breakdown (Google Drive)**](https://drive.google.com/file/d/1xkyqRFW-HgzZsN2BqzQKBQ1yYhKLCd6E/view?usp=drive_link)
+
 ## 🚀 Engineering Highlights
 
 *   **Bare-Metal C Programming:** Firmware is written completely from scratch in Keil uVision without relying on high-level abstraction libraries (e.g., no TivaWare or Arduino IDE). Utilizes direct memory-mapped register manipulation for GPIO, Timers, and Interrupts.
@@ -24,7 +28,6 @@ A complete, end-to-end mechatronics project featuring custom PCB design and bare
 *   `main.c`: The core bare-metal C firmware for the TM4C123G.
 *   `WireCutter_PCB.kicad_pcb` / `.sch`: Custom hardware schematic and PCB layout files.
 *   `Project_Report.pdf`: Comprehensive documentation on the system architecture and circuit design.
-*   `Demo_Video.mp4`: Video demonstration of the fully integrated physical prototype in action.
 
 ## Authors
 - Muhammad Shahzaib Aarbi (2024-MC-15)
